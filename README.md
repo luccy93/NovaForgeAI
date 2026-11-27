@@ -28,7 +28,7 @@ docker compose -f docker/dev/docker-compose.yml up -d
 
 The API will be available at `http://localhost:8000` and the frontend at `http://localhost:3000`.
 
-For production:
+For production: the 
 ```bash
 docker compose -f docker/prod/docker-compose.yml up -d
 ```
